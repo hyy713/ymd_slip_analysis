@@ -1,0 +1,2 @@
+﻿wheelbase,frontTrackWidth,rearTrackWidth,steeringRatio,ackermannRate,sprungMass,unsprungmass,frontRollStiffness,rearRollStiffness,frontRollCenterHeight,rearRollCenterHeight,cogHeight,frontAxleLoadRatio
+1.575,1.22,1.18,4,0.4,270,7,60000,40000,0.03,0.05,0.3,0.48

@@ -1,0 +1,15 @@
+# Generated sensitivity-analysis outputs
+sensitivity_output/*.fig
+sensitivity_output/*.png
+
+# Generated animation frames and videos
+frames/
+output.mp4
+
+# MATLAB autosave / temporary files
+*.asv
+*.m~
+
+# OS metadata
+Thumbs.db
+.DS_Store

@@ -1,0 +1,2 @@
+Parameter,BaseValue,LowScale,HighScale,LowValue,HighValue,SweepSource,MaxLatAccelLow_mps2,MaxLatAccelHigh_mps2,YawMomentAtMaxLatAccelLow_Nm,YawMomentAtMaxLatAccelHigh_Nm,YawMomentAtMaxLatAccelSensitivity,MaxLatAccelSensitivity
+wheelbase,1.575,0.634920634920635,0.952380952380952,1,1.5,value,15.1286665756807,15.1306730968375,481.428094506589,666.353198106104,0.839239571445395,0.000417725060985392
